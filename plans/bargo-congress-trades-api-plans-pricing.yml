@@ -1,0 +1,48 @@
+name: Bargo Congress Trades API pricing
+generated: '2026-11-09'
+method: searched
+source: https://www.bargo.ai/free-apis/congress
+audience: developer-api
+pricing_basis: free
+published: false
+delivery:
+  delivery: managed
+plan_count: 2
+note: The API is free; the page publishes fair-use daily quotas per access tier and no paid tier. A key is free with no card.
+plans:
+- name: Keyless
+  description: Anonymous access, limited per IP.
+  price: 0
+  price_text: FREE · NO CARD
+  features:
+  - Anonymous GET access to all six REST operations
+  limits:
+  - limit_text: keyless 30 requests / 100 rows (per IP)
+- name: Free key
+  description: Free no-card API key raising daily limits.
+  price: 0
+  price_text: FREE · NO CARD
+  features:
+  - Higher daily quota
+  - MCP tool calls
+  limits:
+  - limit_text: with a free key 100 requests / 1,000 rows
+x-canonical:
+  generated: '2026-11-13'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - free
+  units: []
+  plans:
+  - name: Keyless
+    access: other
+    model: free
+    model_how: derived
+    units: []
+    periods: []
+  - name: Free key
+    access: other
+    model: free
+    model_how: derived
+    units: []
+    periods: []

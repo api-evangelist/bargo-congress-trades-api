@@ -5,9 +5,18 @@ artifacts:
   agentic-access/bargo-congress-trades-api-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/bargo-congress-trades-api-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/bargo-congress-trades-api-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/bargo-congress-trades-api-members-api.opencollection.json:
     method: derived
     evidence: openapi/bargo-congress-trades-api-members-api
@@ -35,8 +44,14 @@ artifacts:
   conventions/bargo-congress-trades-api-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/bargo-congress-trades-api-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/bargo-congress-trades-api-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/bargo-congress-trades-api-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/bargo-congress-trades-api-problem-types.yml:
     method: derived
@@ -59,16 +74,31 @@ artifacts:
   heartbeat/2026-11-02.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
+  hosts/bargo-congress-trades-api-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/bargo-congress-trades-api-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
+  json-ld/bargo-congress-trades-api-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/bargo-congress-trades-api-health-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -134,9 +164,15 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/bargo-congress-trades-api-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
+  llms/bargo-congress-trades-api-llms-provenance.yml:
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   llms/bargo-congress-trades-api-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
@@ -175,9 +211,18 @@ artifacts:
   patterns/bargo-congress-trades-api-patterns.yml:
     method: derived
     evidence: declared in the artifact
+  plans/bargo-congress-trades-api-plans-pricing.yml:
+    method: searched
+    evidence: declared in the artifact
+  privacy/bargo-congress-trades-api-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/bargo-congress-trades-api-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
+  regulatory/bargo-congress-trades-api-regulatory-posture.yml:
+    method: unknown
+    evidence: no authorship recorded
   rules/bargo-congress-trades-api-rules.yml:
     method: generated
     evidence: declared in the artifact
@@ -190,6 +235,15 @@ artifacts:
   skills/bargo-congress-api.md:
     method: unknown
     evidence: no authorship recorded
+  terms/bargo-congress-trades-api-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/bargo-congress-trades-api-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/bargo-congress-trades-api-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
   well-known/bargo-congress-trades-api-mcp-server-card.json:
     method: unknown
     evidence: no authorship recorded
