@@ -1,0 +1,322 @@
+aid: bargo-congress-trades-api
+name: Bargo Congress Trades API
+
+description: A free JSON REST API and hosted MCP server from Bargo that normalizes U.S. House and Senate STOCK Act securities transaction disclosures
+  into a queryable dataset — currently 42,000+ disclosed trades across 415 members and 4,100+ tickers. Six read-only GET operations cover trades
+  (filterable by ticker, member, chamber, transaction type and date range), a member roster, per-member disclosure histories, aggregate statistics,
+  and a dataset-freshness health check. Unusually for a free congressional-trading tracker, every row carries per-trade price performance — estimated
+  price at the trade, latest price, and percent move since. Records are parsed and deduplicated from the official U.S. House Clerk Financial Disclosure
+  reports and Senate eFD Periodic Transaction Reports, so disclosures lag transactions by up to ~45 days. Access is anonymous by default at a
+  lower quota; a free no-card API key raises limits and unlocks a focused three-tool MCP server for agents. Open CORS, an embeddable browser widget,
+  and first-party JavaScript and Python clients. Attribution is required; bulk redistribution of raw records is not permitted.
+
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+
+accessModel:
+  pricing: free
+  onboarding: self-serve
+  trial: false
+  try_now: true
+  public: false
+  gated: none
+  gated_source:
+  - onboarding
+  label: Free · Self-serve signup
+  confidence: high
+  source:
+  - plans
+  - authentication
+  - rate-limits
+  - security
+  generated: '2026-11-20'
+  method: derived
+image: https://www.bargo.ai/favicon.png
+
+url: https://raw.githubusercontent.com/api-evangelist/bargo-congress-trades-api/refs/heads/main/apis.yml
+
+created: '2026-07-26'
+
+modified: '2026-08-09'
+
+specificationVersion: '0.23'
+
+tags:
+- Congress
+- Finance
+- Stocks
+- Government
+- stock-act
+- MCP
+- Congressional Trading
+- financial-disclosure
+- Market Data
+- Public Data
+- Open Data
+tags_raw:
+- Congress
+- Finance
+- Stocks
+- Government
+- stock-act
+- MCP
+- Congressional Trading
+- financial-disclosure
+- Market Data
+- Public Data
+- Free API
+- Open Data
+
+tags_raw:
+- congress
+- finance
+- stocks
+- government
+- stock-act
+- mcp
+- congressional-trading
+- financial-disclosure
+- market-data
+- public-data
+- free-api
+- open-data
+
+maintainers:
+- FN: Bargo
+  url: https://www.bargo.ai/
+  email: support@bargo.ai
+
+common:
+- type: Plans
+  url: plans/bargo-congress-trades-api-plans-pricing.yml
+- type: Spectral
+  url: rules/bargo-congress-trades-api-rules.yml
+- type: JSONLD
+  url: json-ld/bargo-congress-trades-api-context.jsonld
+- type: Vocabulary
+  url: vocabulary/bargo-congress-trades-api-vocabulary.yml
+- type: Deprecation
+  url: lifecycle/bargo-congress-trades-api-lifecycle.yml
+- type: Hosts
+  url: hosts/bargo-congress-trades-api-hosts.yml
+- type: IntegrationEdges
+  url: integrations/bargo-congress-trades-api-integration-edges.yml
+- type: Vendors
+  url: vendors/bargo-congress-trades-api-vendors.yml
+- type: Website
+  url: https://www.bargo.ai/
+- type: DomainSecurity
+  url: security/bargo-congress-trades-api-domain-security.yml
+- type: AgenticAccess
+  url: agentic-access/bargo-congress-trades-api-agentic-access.yml
+- type: Authentication
+  url: authentication/bargo-congress-trades-api-authentication.yml
+- type: DeveloperPortal
+  url: https://www.bargo.ai/free-apis/congress
+- type: Documentation
+  url: https://www.bargo.ai/free-apis/congress
+- type: APIReference
+  url: https://www.bargo.ai/free-apis/congress/openapi.json
+- type: GettingStarted
+  url: https://www.bargo.ai/free-apis/congress
+- type: SignUp
+  url: https://www.bargo.ai/free-apis/dash
+- type: Support
+  url: https://www.bargo.ai/contact
+- type: TermsOfService
+  url: https://www.bargo.ai/free-apis/terms
+- type: PrivacyPolicy
+  url: https://www.bargo.ai/privacy
+- type: GitHubOrganization
+  url: https://github.com/bargo-ai
+- type: Blog
+  url: https://www.bargo.ai/research
+- type: MCPServer
+  url: mcp/bargo-congress-trades-api-mcp.yml
+- type: ToolCrosswalk
+  url: mcp/bargo-congress-trades-api-tool-crosswalk.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: LLMsTxt
+  url: llms/bargo-congress-trades-api-llms.txt
+- type: WellKnown
+  url: well-known/bargo-congress-trades-api-well-known.yml
+- type: Packages
+  url: packages/bargo-congress-trades-api-packages.yml
+- type: SDKs
+  url: packages/bargo-congress-trades-api-packages.yml
+- type: Conventions
+  url: conventions/bargo-congress-trades-api-conventions.yml
+- type: ErrorCatalog
+  url: errors/bargo-congress-trades-api-problem-types.yml
+- type: DataModel
+  url: data-model/bargo-congress-trades-api-data-model.yml
+- type: RateLimits
+  url: rate-limits/bargo-congress-trades-api-rate-limits.yml
+- type: Lifecycle
+  url: lifecycle/bargo-congress-trades-api-lifecycle.yml
+- type: Conformance
+  url: conformance/bargo-congress-trades-api-conformance.yml
+- type: Components
+  url: components/bargo-congress-trades-api-components.yml
+- type: Examples
+  url: examples/_index.yml
+- type: Overlay
+  url: overlays/bargo-congress-trades-api-congress-trades-overlay.yaml
+- type: UsageTerms
+  url: terms/bargo-congress-trades-api-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/bargo-congress-trades-api-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/bargo-congress-trades-api-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/bargo-congress-trades-api-ai-preferences.yml
+- type: DataLicense
+  url: data-license/bargo-congress-trades-api-data-license.yml
+
+apis:
+- name: Congress Trades MCP Server
+  description: A focused Streamable HTTP MCP server exposing three read-only tools over the Congress Trades dataset — get_congress_trades, get_congress_member
+    and get_congress_stats. The handshake and tools/list are anonymous; tool calls require a free fak_ key via X-Api-Key, Bearer, or a token query
+    parameter. An official Docker image bridges stdio-only MCP clients to it.
+  humanURL: https://www.bargo.ai/free-apis/congress
+  baseURL: https://www.bargo.ai/free-apis/congress/mcp
+  tags:
+  - MCP
+  - Agents
+  - Congress
+  - Stocks
+  tags_raw:
+  - mcp
+  - agents
+  - congress
+  - stocks
+  properties:
+  - type: MCPServer
+    url: mcp/bargo-congress-trades-api-mcp.yml
+  - type: MCPServer
+    url: https://www.bargo.ai/free-apis/congress/mcp
+  - type: ToolCrosswalk
+    url: mcp/bargo-congress-trades-api-tool-crosswalk.yml
+  - type: AgentSkill
+    url: skills/_index.yml
+  - type: Authentication
+    url: authentication/bargo-congress-trades-api-authentication.yml
+  - type: Documentation
+    url: https://github.com/bargo-ai/bargo-free-api-packages/blob/main/docs/mcp.md
+  aid: bargo-congress-trades-api:congress-trades-mcp-server
+- aid: bargo-congress-trades-api:bargo-congress-trades-api-members-api
+  name: Bargo Congress Trades API Members API
+  description: Members of Congress and their disclosure histories.
+  humanURL: https://www.bargo.ai/free-apis/congress
+  baseURL: https://www.bargo.ai/free-apis/congress/v1
+  tags:
+  - Members
+  properties:
+  - type: OpenAPI
+    url: openapi/bargo-congress-trades-api-members-api-openapi.yml
+  - type: Documentation
+    url: https://www.bargo.ai/free-apis/congress
+  - type: APIReference
+    url: https://www.bargo.ai/free-apis/congress
+  - type: Authentication
+    url: authentication/bargo-congress-trades-api-authentication.yml
+  - type: Conventions
+    url: conventions/bargo-congress-trades-api-conventions.yml
+  - type: ErrorCatalog
+    url: errors/bargo-congress-trades-api-problem-types.yml
+  - type: DataModel
+    url: data-model/bargo-congress-trades-api-data-model.yml
+  - type: RateLimits
+    url: rate-limits/bargo-congress-trades-api-rate-limits.yml
+  - type: Examples
+    url: examples/_index.yml
+  - type: Components
+    url: components/bargo-congress-trades-api-components.yml
+  - type: SDKs
+    url: packages/bargo-congress-trades-api-packages.yml
+- aid: bargo-congress-trades-api:bargo-congress-trades-api-statistics-api
+  name: Bargo Congress Trades API Statistics API
+  description: Aggregate dataset statistics and freshness.
+  humanURL: https://www.bargo.ai/free-apis/congress
+  baseURL: https://www.bargo.ai/free-apis/congress/v1
+  tags:
+  - Statistics
+  properties:
+  - type: OpenAPI
+    url: openapi/bargo-congress-trades-api-statistics-api-openapi.yml
+  - type: Documentation
+    url: https://www.bargo.ai/free-apis/congress
+  - type: APIReference
+    url: https://www.bargo.ai/free-apis/congress
+  - type: Authentication
+    url: authentication/bargo-congress-trades-api-authentication.yml
+  - type: Conventions
+    url: conventions/bargo-congress-trades-api-conventions.yml
+  - type: ErrorCatalog
+    url: errors/bargo-congress-trades-api-problem-types.yml
+  - type: DataModel
+    url: data-model/bargo-congress-trades-api-data-model.yml
+  - type: RateLimits
+    url: rate-limits/bargo-congress-trades-api-rate-limits.yml
+  - type: Examples
+    url: examples/_index.yml
+  - type: Components
+    url: components/bargo-congress-trades-api-components.yml
+  - type: SDKs
+    url: packages/bargo-congress-trades-api-packages.yml
+  - type: JSONSchema
+    url: json-schema/bargo-congress-trades-api-health-schema.json
+- aid: bargo-congress-trades-api:bargo-congress-trades-api-trades-api
+  name: Bargo Congress Trades API Trades API
+  description: Normalized House and Senate securities transactions.
+  humanURL: https://www.bargo.ai/free-apis/congress
+  baseURL: https://www.bargo.ai/free-apis/congress/v1
+  tags:
+  - Trade
+  tags_raw:
+  - Trades
+  properties:
+  - type: OpenAPI
+    url: openapi/bargo-congress-trades-api-trades-api-openapi.yml
+  - type: Documentation
+    url: https://www.bargo.ai/free-apis/congress
+  - type: APIReference
+    url: https://www.bargo.ai/free-apis/congress
+  - type: Authentication
+    url: authentication/bargo-congress-trades-api-authentication.yml
+  - type: Conventions
+    url: conventions/bargo-congress-trades-api-conventions.yml
+  - type: ErrorCatalog
+    url: errors/bargo-congress-trades-api-problem-types.yml
+  - type: DataModel
+    url: data-model/bargo-congress-trades-api-data-model.yml
+  - type: RateLimits
+    url: rate-limits/bargo-congress-trades-api-rate-limits.yml
+  - type: Examples
+    url: examples/_index.yml
+  - type: Components
+    url: components/bargo-congress-trades-api-components.yml
+  - type: SDKs
+    url: packages/bargo-congress-trades-api-packages.yml
+
+generated:
+  by: apis.io/add
+  model: claude-opus-4-8
+  confidence: 97
+  at: '2026-07-26T21:08:54.376Z'
+x-enrichment:
+  date: '2026-11-09'
+  status: enriched
+  artifacts_added: 2
+  pass: local-v6
