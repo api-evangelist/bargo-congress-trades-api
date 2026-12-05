@@ -28,7 +28,7 @@ plans:
   limits:
   - limit_text: with a free key 100 requests / 1,000 rows
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - free
