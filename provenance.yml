@@ -98,6 +98,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/bargo-congress-trades-api-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -111,12 +114,15 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/bargo-congress-trades-api-health-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -180,6 +186,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/bargo-congress-trades-api-lifecycle.yml:
